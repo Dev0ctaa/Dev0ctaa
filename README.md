@@ -45,7 +45,8 @@ idea_fija: "el código limpio y los sistemas seguros van de la mano"
 
 | Categoría | Herramientas |
 |:--|:--|
-| **Lenguajes** | C · C++ · Python · Java · PHP · HTML · CSS |
+| **Lenguajes de programación** | C · C++ · Python · Java · PHP |
+| **Marcado y estilos** | HTML · CSS |
 | **Bases de datos** | MySQL · SQL |
 | **Sistema Operativo** | Ubuntu Linux |
 | **IDEs / Editores** | Visual Studio Code · NetBeans · Sublime Text · Borland |
