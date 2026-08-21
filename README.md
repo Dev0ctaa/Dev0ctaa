@@ -1,126 +1,41 @@
-<!--
-  Antes de subir este archivo a tu repositorio "TU-USUARIO/TU-USUARIO":
-  1) Reemplaza [Tu Nombre] por tu nombre real.
-  2) Reemplaza TU-USUARIO por tu usuario de GitHub (aparece 3 veces, en la sección de estadísticas).
--->
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/wave.gif" width="100%">
+<img src="https://c.tenor.com/fYg91qBpDdgAAAAi/bongo-cat-transparent.gif" width="90"/>
 
-<img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/docomo/205/ghost_1f47b.png" width="55" alt="ghost">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Hola%2C+soy+Octa+%F0%9F%91%BB;Desarrollador+de+Software;Amante+de+la+Ciberseguridad;Bienvenido+a+mi+perfil" alt="Typing SVG" />
 
-# ¡Hola! Soy [Tu Nombre] 👋
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00A8E8&center=true&vCenter=true&width=640&lines=Desarrollador+de+Software;Entusiasta+de+la+Ciberseguridad;Trabajo+en+Linux+%2F+Ubuntu;Bases+de+Datos+%26+Backend;Aprendiendo+algo+nuevo+cada+d%C3%ADa" alt="Typing SVG">
+<img src="https://emojipedia-us.s3.amazonaws.com/source/skype/289/ghost_1f47b.png" width="45"/>
+<img src="https://c.tenor.com/cXlrPENTVkEAAAAi/chika-dance.gif" width="45"/>
+<img src="https://emojipedia-us.s3.amazonaws.com/source/skype/289/ghost_1f47b.png" width="45"/>
 
 </div>
 
-<br>
-
-## 🧭 Sobre mí
-
-- 💻 Desarrollador de software, enfocado en escribir código claro y mantenible.
-- 🔐 Me interesa profundamente el mundo de la **ciberseguridad**.
-- 🐧 Trabajo principalmente en **Linux (Ubuntu)**.
-- 🗄️ Me muevo cómodo entre lógica de backend y bases de datos relacionales.
-- 📚 En constante aprendizaje: hoy resuelvo un problema, mañana el siguiente.
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <br>
 
-## 🧩 Mi Stack
+## <img src="https://c.tenor.com/cXlrPENTVkEAAAAi/chika-dance.gif" width="30"/> Sobre mí
 
-```mermaid
-flowchart LR
-  A>"Yo"] --> B["Lenguajes"]
-  A --> C["Bases de Datos"]
-  A --> D["Herramientas / IDEs"]
-  A --> E["Sistema"]
-  A --> F(["Ciberseguridad"])
-
-  B --> B1((C))
-  B --> B2((C++))
-  B --> B3((Python))
-  B --> B4((Java))
-  B --> B5((PHP))
-  B --> B6((HTML/CSS))
-
-  C --> C1[(MySQL)]
-  C --> C2[(SQL)]
-
-  D --> D1[VS Code]
-  D --> D2[NetBeans]
-  D --> D3[Sublime Text]
-  D --> D4[Borland C++]
-
-  E --> E1[Ubuntu/Linux]
+```yaml
+nombre: Octa
+enfoque: Desarrollo de Software & Ciberseguridad
+sistema_operativo: Ubuntu Linux
+idea_fija: "el código limpio y los sistemas seguros van de la mano"
 ```
 
-<br>
-
-## 🛠️ Lenguajes de Programación
-
-<div align="center">
-
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-</div>
-
-## 🗄️ Bases de Datos
-
-<div align="center">
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge)
-
-</div>
-
-## 🧰 IDEs y Herramientas
-
-<div align="center">
-
-![VSCode](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![SublimeText](https://img.shields.io/badge/Sublime%20Text-FF9800?style=for-the-badge&logo=sublimetext&logoColor=white)
-![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge)
-![Borland](https://img.shields.io/badge/Borland%20C++-A6242A?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
-## 🖥️ Sistema Operativo
-
-<div align="center">
-
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-</div>
-
-## 🔐 Área de Interés
-
-<div align="center">
-
-![Cybersecurity](https://img.shields.io/badge/Ciberseguridad-0B3D2E?style=for-the-badge&logo=protonvpn&logoColor=64FFDA)
-![SoftwareDev](https://img.shields.io/badge/Desarrollo%20de%20Software-1E1E1E?style=for-the-badge)
-
-</div>
+- 🔐 Me apasiona la **ciberseguridad**: análisis de vulnerabilidades, buenas prácticas y hardening de sistemas.
+- 💻 Desarrollo software en distintos lenguajes y paradigmas, desde bajo nivel hasta web.
+- 🐧 Trabajo principalmente en **Ubuntu Linux**.
+- 🗄️ Me manejo con bases de datos relacionales: **MySQL** y **SQL** en general.
+- 🌱 Siempre aprendiendo algo nuevo, un poco cada día.
 
 <br>
 
-## 📊 Estadísticas de GitHub
+## <img src="https://c.tenor.com/cXlrPENTVkEAAAAi/chika-dance.gif" width="30"/> Stack Tecnológico
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=TU-USUARIO&show_icons=true&theme=tokyonight&hide_border=true" width="48%">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=TU-USUARIO&theme=tokyonight&hide_border=true" width="48%">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU-USUARIO&layout=compact&theme=tokyonight&hide_border=true" width="50%">
+<img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,php,java,mysql,linux,vscode,sublime&theme=dark" />
 
 </div>
 
@@ -128,10 +43,56 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/docomo/205/ghost_1f47b.png" width="35" alt="ghost">
+| Categoría | Herramientas |
+|:--|:--|
+| **Lenguajes** | C · C++ · Python · Java · PHP · HTML · CSS |
+| **Bases de datos** | MySQL · SQL |
+| **Sistema Operativo** | Ubuntu Linux |
+| **IDEs / Editores** | Visual Studio Code · NetBeans · Sublime Text · Borland |
+| **Enfoque** | Desarrollo de Software · Ciberseguridad |
 
-*El código limpio siempre parece escrito por alguien a quien le importa.*
+</div>
 
-<img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/wave.gif" width="100%">
+<br>
+
+## <img src="https://c.tenor.com/cXlrPENTVkEAAAAi/chika-dance.gif" width="30"/> Herramientas de Desarrollo
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
+<img src="https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apache-netbeanside&logoColor=white"/>
+<img src="https://img.shields.io/badge/Sublime%20Text-FF9800?style=for-the-badge&logo=sublime-text&logoColor=white"/>
+<img src="https://img.shields.io/badge/Borland-8B0000?style=for-the-badge&logo=borlandcplusplusbuilder&logoColor=white"/>
+<br>
+<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=databricks&logoColor=white"/>
+<br>
+<img src="https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=hackaday&logoColor=00FF00"/>
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<br>
+
+## <img src="https://c.tenor.com/cXlrPENTVkEAAAAi/chika-dance.gif" width="30"/> Actividad
+
+<div align="center">
+
+<img src="https://github.com/DHANOLA/DHANOLA/raw/output/github-contribution-grid-snake.svg" alt="snake" width="90%">
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://c.tenor.com/fYg91qBpDdgAAAAi/bongo-cat-transparent.gif" width="70"/>
+
+### `while(true) { seguir_aprendiendo(); }`
+
+<img src="https://emojipedia-us.s3.amazonaws.com/source/skype/289/ghost_1f47b.png" width="35"/>
 
 </div>
